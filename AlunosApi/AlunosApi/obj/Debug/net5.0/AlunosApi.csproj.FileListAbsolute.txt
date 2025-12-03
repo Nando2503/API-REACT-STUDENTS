@@ -22,7 +22,6 @@ C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\b
 C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
 C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Microsoft.IdentityModel.Tokens.dll
 C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Microsoft.OpenApi.dll
-C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Newtonsoft.Json.dll
 C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
@@ -59,3 +58,9 @@ C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\o
 C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\obj\Debug\net5.0\ref\AlunosApi.dll
 C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\obj\Debug\net5.0\AlunosApi.pdb
 C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\obj\Debug\net5.0\AlunosApi.genruntimeconfig.cache
+C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\fellu\OneDrive\Área de Trabalho\StudentsApiREACT\AlunosApi\AlunosApi\bin\Debug\net5.0\Microsoft.Extensions.Identity.Stores.dll
